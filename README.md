@@ -28,6 +28,19 @@ Final_test/
 │   ├── expected_results.xlsx      # Эталонные результаты
 │   └── README.md                  # Описание тестовых данных
 
+results_test/
+├── run_1/
+│   ├── comparison.xlsx               # Сравнение с эталоном
+│   └── electricity_check_result.xlsx # Результат проверки 
+├── run_2/
+│   ├── comparison.xlsx               # Сравнение с эталоном
+│   └── electricity_check_result.xlsx # Результат проверки     
+├── run_3/
+│   ├── comparison.xlsx               # Сравнение с эталоном
+│   └── electricity_check_result.xlsx # Результат проверки 
+|
+├── screenshots/                      # Результат проверки
+│   
 ```
 
 ## **2. Требования**
